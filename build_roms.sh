@@ -81,8 +81,8 @@ setup_ssh() {
 }
 
 setup_git() {
-    git config --global user.name "ansh-builder"
-    git config --global user.email "ansh-builder@users.noreply.github.com"
+    git config --global user.name "ram1nsss"
+    git config --global user.email "ram1nsss@users.noreply.github.com"
     git lfs install >/dev/null
     success "Git: $(git config --global user.name) <$(git config --global user.email)>"
 }
